@@ -33,8 +33,8 @@ This project presents a deep learning framework for automatic detection and clas
 
 ## Results
 
-- Classification Accuracy: 95–98%
-- Real-Time Inference Latency: <50 ms
+- Classification Accuracy:
+- Real-Time Inference Latency:
 
 ## Future Work
 
